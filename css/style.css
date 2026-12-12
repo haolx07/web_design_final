@@ -1,0 +1,187 @@
+@font-face {
+  font-family: "Akira"; /* set name */
+  src: url(../fonts/Akira\ Expanded\ Demo.otf); /* url of the font */
+}
+
+@font-face {
+  font-family: "Black"; /* set name */
+  src: url(../fonts/Arial\ Black.ttf); /* url of the font */
+}
+
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    /* font-family: "Lefty"; */
+}
+
+html{
+    font-size:60%;
+    overflow-x: hidden; /*deletes overflows on x-axis*/
+}
+
+body{
+    background-image: url("../images/textured-mulberry-paper.jpg"); /*edit if necessary*/
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat-y;
+    color : black;
+}
+
+.header{
+    font-family: "Black";
+    position : fixed;
+    width : 100%;
+    top : 0%;
+    left : 0%;
+    padding : 4rem 15%;
+    background : rgba(0, 0, 0, 0.053);
+    backdrop-filter: blur(3px);
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+#menu-icon{
+    font-size: 3.5rem;
+    color : #2D3C7C;
+    display : none;
+}
+
+.logo{
+    font-size : 3rem;
+    color : black;
+    font-weight : 800;
+    cursor : pointer;
+    transition : all 0.3s ease-in-out;
+}
+
+.logo:hover{
+    transform : scale(1.1)
+}
+
+span{
+    background : linear-gradient(90deg, #2D3C7C, #8278B8);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.navbar a{
+    font-size: 1.8rem;
+    color : black;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: color 0.3 ease-in-out;
+    position: relative;
+    border-bottom : 3px solid transparent;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -6px;
+    background-color: #606eab;
+    transition: width 0.3s ease-in-out;
+}
+
+.navbar a:hover {
+    color: #606eab;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+.contact-btn {
+    font-size: 1.8rem;
+    padding: 1rem 2rem;
+    border-radius: 3rem;
+    margin-left: 4rem;
+    color: white;
+    background: linear-gradient(90deg, #2D3C7C, #8278B8);
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border: none;
+    text-wrap: nowrap;
+}
+
+.contact-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(45, 60, 124, 0.3);
+}
+
+section{
+    min-height : 100vh;
+    padding : 10rem 15%;
+}
+
+.home{
+    display : flex;
+    align-items: center;
+    justify-content: center;
+    gap : 15rem;
+}
+
+.home-content{
+    font-family: "Akira";
+    display : flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align : right;
+}
+
+.home-content h1{
+    font-size : 8rem;
+    font-weight : 700;
+    margin-top : 1.5rem;
+    line-height : 1;
+}
+
+.home-content h4{
+    font-size : 3rem;
+    color : #2D3C7C;
+    margin : 1rem 0;
+}
+
+.home-img img{
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px #939abc;
+    transition: 0.4s ease-in-out;
+}
+
+.home-img img:hover{
+    box-shadow: 0 0 25px #939abc, 
+                0 0 50px #939abc,
+                0 0 100px #939abc
+}
+
+.social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    padding: 1rem;
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    color: #8278B8;
+    margin: 3rem 0.5rem;
+   
+    transition: 0.3s ease-in-out;
+}
+
+.social-icons a:hover{
+    color: #2D3C7C;
+    background-color: rgba(0, 0, 0, 0.216);
+    transform: scale(1.2)translateY(-5px);
+    box-shadow: 0 0 25px;
+}
